@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CSR GEN Z</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@300;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body>
+<canvas id="gl"></canvas>
+<header>
+  <b>CSR GEN Z</b>
+  <nav id="nav"></nav>
+  <div id="music-controls">
+    <button id="musicPlay">Play Music</button>
+    <button id="musicMute">Sound On</button>
+    <input id="musicVolume" type="range" min="0" max="1" step="0.01" value="0.5" aria-label="Music volume">
+  </div>
+</header>
+<main>
+<section data-n="Home"><h1>CSR<br>GEN Z</h1><p>The fourth generation of our family. Different stories, one home to come back to.</p><button data-go="1">Enter the experience</button></section>
+<section data-n="The Seven"><h2>Meet the <span id="count">7</span></h2><p>3 boys and 4 girls. Tap a light to meet someone.</p><div id="seven"></div></section>
+<section data-n="Boys"><h2>The boys</h2><div id="boys" class="cast"></div></section>
+<section data-n="Girls"><h2>The girls</h2><div id="girls" class="cast"></div></section>
+<section data-n="Together"><h2>Our togetherness</h2><p>Cousins are the first friends we never had to look for. Growing up as the fourth generation means keeping the door open, even when life takes us far apart. Drag the photos.</p>
+<div id="memories"><figure><img src="assets/together.jpeg" alt="The seven of us"><figcaption>Us</figcaption></figure><figure><img src="assets/together.jpeg" alt="Together"><figcaption>Stay close</figcaption></figure></div></section>
+<section data-n="Wishes"><h2>Our wishes</h2><p>May each of us find our way, be happy and succeed. May we keep showing up for one another, however much things change.</p><div id="stars"></div><h3>CSR GEN Z — Seven Souls, One Family, Endless Memories.</h3><button data-go="0">Replay from the beginning</button></section>
+</main>
+<footer><button id="prev">Prev</button><i><s id="bar"></s></i><button id="next">Next</button></footer>
+<dialog id="pop"><button id="close">Close</button><div id="zoom"></div><h3 id="name"></h3><p id="num"></p><div><button id="pp">Previous</button> <button id="pn">Next</button></div></dialog>
+<audio id="music" src="assets/background-music.mp3" loop preload="auto"></audio>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="js/characters.js"></script><script src="js/main.js"></script></body></html>
